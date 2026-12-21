@@ -1,0 +1,1 @@
+print("amogha vvce")
