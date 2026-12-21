@@ -1,1 +1,1 @@
-print("amogha vvce")
+print("amogha!! vvce")
